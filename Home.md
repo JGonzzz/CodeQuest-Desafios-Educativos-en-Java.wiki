@@ -17,7 +17,7 @@ La aplicación se estructura en cuatro clases principales, cada una enfocada en 
 
 3. *AdivinanzaNumero*: Ofrece un juego de adivinanza numérica, donde el programa genera un número aleatorio y el usuario debe adivinarlo. Se proporcionan pistas (mayor o menor) después de cada intento del usuario hasta que se adivine correctamente.
 
-4. *JuegoNumerico*: Presenta preguntas de opción múltiple sobre matemáticas. El usuario elige una respuesta entre varias opciones y recibe retroalimentación sobre su respuesta después de cada pregunta. Al final del juego, se muestra la puntuación obtenida.
+4. *AdivinanzaMatematicas*: Presenta preguntas de opción múltiple sobre matemáticas. El usuario elige una respuesta entre varias opciones y recibe retroalimentación sobre su respuesta después de cada pregunta. Al final del juego, se muestra la puntuación obtenida.
 
 5. *PreguntasProgramacion*: Implementa un juego de preguntas sobre programación en Java. Las preguntas abordan conceptos fundamentales y el usuario responde introduciendo texto. Se valida cada respuesta y se proporciona retroalimentación inmediata hasta que se respondan correctamente todas las preguntas.
 
